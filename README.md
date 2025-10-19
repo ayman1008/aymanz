@@ -1,5 +1,5 @@
 # 💫 About Me:
-im ayman <br>curreltly working on projects which will do wonder in terms of AI in healthcare<br>lets collabrate to do better for AI in health care
+im ayman <br>curreltly working on projects which will do wonder in terms of AI in healthcare<br>lets collabrate to do better for AI in health care.
 
 
 ## 🌐 Socials:
